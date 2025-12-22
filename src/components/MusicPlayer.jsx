@@ -81,7 +81,7 @@ const MusicPlayer = forwardRef((props, ref) => {
   return (
     <>
       <audio ref={audioRef} loop preload="auto">
-        <source src="/Sample/music/music.mp3" type="audio/mpeg" />
+        <source src={`${import.meta.env.BASE_URL}music/music.mp3`} type="audio/mpeg" />
         Your browser does not support the audio element.
       </audio>
       <button
