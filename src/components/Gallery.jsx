@@ -10,18 +10,46 @@ function Gallery({ isActive }) {
   const photosRef = useRef([]);
   const lightboxImgRef = useRef(null);
 
-  const photos = [
-    { src: "/Sample/images/memories/pic1.jpeg", alt: "Memory 1" },
-    { src: "/Sample/images/memories/pic2.jpeg", alt: "Memory 2" },
-    { src: "/Sample/images/memories/pic3.jpeg", alt: "Memory 3" },
-    { src: "/Sample/images/memories/pic4.jpeg", alt: "Memory 4" },
-    { src: "/Sample/images/memories/pic5.jpeg", alt: "Memory 5" },
-    { src: "/Sample/images/memories/pic6.jpeg", alt: "Memory 6" },
-    { src: "/Sample/images/memories/pic7.jpeg", alt: "Memory 7" },
-    { src: "/Sample/images/memories/pic8.jpeg", alt: "Memory 8" },
-    { src: "/Sample/images/memories/pic9.jpeg", alt: "Memory 9" },
+ const photos = [
+  {
+    src: `${import.meta.env.BASE_URL}images/memories/pic1.jpeg`,
+    alt: "Memory 1",
+  },
+  {
+    src: `${import.meta.env.BASE_URL}images/memories/pic2.jpeg`,
+    alt: "Memory 2",
+  },
+  {
+    src: `${import.meta.env.BASE_URL}images/memories/pic3.jpeg`,
+    alt: "Memory 3",
+  },
+  {
+    src: `${import.meta.env.BASE_URL}images/memories/pic4.jpeg`,
+    alt: "Memory 4",
+  },
+  {
+    src: `${import.meta.env.BASE_URL}images/memories/pic5.jpeg`,
+    alt: "Memory 5",
+  },
+  {
+    src: `${import.meta.env.BASE_URL}images/memories/pic6.jpeg`,
+    alt: "Memory 6",
+  },
+  {
+    src: `${import.meta.env.BASE_URL}images/memories/pic7.jpeg`,
+    alt: "Memory 7",
+  },
+  {
+    src: `${import.meta.env.BASE_URL}images/memories/pic8.jpeg`,
+    alt: "Memory 8",
+  },
+  {
+    src: `${import.meta.env.BASE_URL}images/memories/pic9.jpeg`,
+    alt: "Memory 9",
+  },
+];
 
-  ];
+
 
   // Reveal photos with GSAP when page becomes active
   useEffect(() => {

@@ -86,6 +86,9 @@ function App() {
       <MusicPlayer ref={musicPlayerRef} />
       <Hearts />
 
+
+      
+
       {/* PAGE 1: Countdown Timer */}
       <div
         ref={page1Ref}
@@ -135,7 +138,7 @@ function App() {
       {/* PAGE 2: Celebration/QNA Page */}
       <div
         ref={page2Ref}
-        className={`page ${currentPage === 2 ? "active" : ""}`}
+        className={`page ${currentPage === 2 ? "active" : "hidden"}`}
         style={{ visibility: currentPage === 2 ? "visible" : "hidden" }}
       >
         <CelebrationPage
@@ -171,7 +174,7 @@ function App() {
         <Gallery isActive={currentPage === 4} />
         <section className="final">
           <h2 className="final-message">💖 Forever Yours — Abhishek Tripathi 💖</h2>
-          <p className="final-subtitle">Your personalized closing message ✨</p>
+          <p className="final-subtitle">I Love you forever meri Jaan 😚❤️❤️✨</p>
         </section>
       </div>
 

@@ -452,12 +452,12 @@ function CelebrationPage({ onComplete, musicPlayerRef }) {
             {activatedButtons.music && (
               <div className="decoration-music dance-container">
                 <img
-                    src="/Sample/images/gifs/dance1.gif"
+                    src={`${import.meta.env.BASE_URL}images/gifs/dance1.gif`}
                     alt="Dancing Bubu Dudu"
                     className="dance-character"
                 />
-                  <img src="/Sample/images/gifs/dance2.gif" alt="Dance 2" className="dance-character" />
-                  <img src="/Sample/images/gifs/dance3.gif" alt="Dance 3" className="dance-character" />
+                  <img src={`${import.meta.env.BASE_URL}images/gifs/dance2.gif`} alt="Dance 2" className="dance-character" />
+                  <img src={`${import.meta.env.BASE_URL}images/gifs/dance3.gif`} alt="Dance 3" className="dance-character" />
               </div>
             )}
 
